@@ -83,6 +83,7 @@ function handleEducationSetupClick () {
         `
     );
  
+    // This container has all of our videos
     general.pageContentContainer.insertAdjacentHTML('beforeend',
         `
         <div class = 'masterVideosContainer'>
@@ -111,20 +112,6 @@ function handleEducationSetupClick () {
 
                 <div class = 'videoTagsContainer'>
                     <span class='videoTag'>Budgeting</span>
-                </div>
-            </div>
-
-            <div class = 'individualVideoContainer'>
-                <a href='https://www.youtube.com/watch?v=sCiE4X_y1a0' class='videoPictureContainer'>
-                    <img src = 'https://img.youtube.com/vi/sCiE4X_y1a0/hqdefault.jpg' class = 'videoImage'> 
-                </a>
-                
-                <p class = 'videoTitle'> What Is a Savings Account and How Do They Work?
-                </p>
-
-                <div class = 'videoTagsContainer'>
-                    <span class='videoTag'>Mindset</span>
-                    <span class='videoTag'>Savings</span>
                 </div>
             </div>
 
