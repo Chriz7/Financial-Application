@@ -201,7 +201,7 @@ table tr {
     cursor: pointer; 
     transition: background-color 0.2s ease;
     margin: 10px 10px;
-    height: 45px;
+    padding: 12ox 20px;
 }
 
 .controlButton {

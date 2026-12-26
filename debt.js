@@ -112,8 +112,14 @@ function handleDebtSetupClick() {
         <div class = 'debtStrategiesContainer centered'>
             <p class = 'debtSubSectionTitle darkTitle'>Strategy</p>
             <div class="strategySelections">
-                <button class = 'controlButton blueButton' id="selectedSnowball">Snowball</button>
-                <button class = 'controlButton blueButton' id="selectedAvalanche">Avalanche</button>
+                <button class = 'controlButton blueButton' id="selectedSnowball">
+                    Snowball
+                    <span>(Lowest balance first)</span>
+                </button>
+                <button class = 'controlButton blueButton' id="selectedAvalanche">
+                    Avalanche
+                    <span>(Highest interest first)</span>
+                </button>
             </div>
         </div>
 
