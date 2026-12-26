@@ -84,9 +84,7 @@ export function setupHomeShortcutListener (homeShortcutBtn) {
             `
         );
 
-        //pointers to shortcut buttons
-
-        
+        //pointers to shortcut buttons        
         if (!homeEventsLoaded)
         {
             //creating pointers to the button and the intro container. if either is clicked the user will

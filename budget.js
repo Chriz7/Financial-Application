@@ -387,13 +387,13 @@ function addRowToTable (tableID) {
     const newRow = document.createElement('tr');
 
      newRow.innerHTML = `
-     <td>
-        <div class="removeButtonContainer">
-            <button class="removeAccount">-</button>
-        </div>
-     </td>
-     <td contenteditable="true">Account</td>
-     <td contenteditable="true">0</td>
+        <td>
+            <div class="removeButtonContainer">
+                <button class="removeAccount">-</button>
+            </div>
+        </td>
+        <td contenteditable="true">Account</td>
+        <td contenteditable="true">0</td>
     `;
 
     table.appendChild(newRow);

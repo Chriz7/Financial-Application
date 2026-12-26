@@ -126,40 +126,5 @@
 
 @media (max-width: 700px) {
 
-    .masterBudgetContainer {
-    flex-direction: column;
-    width: 95%;
-    align-items: center;
-}
-
-    .summaryContainer {
-        order: 1;
-    }
-
-    .incomeNeedsContainer {
-        order: 2;
-    }
-
-    .Savings-Wants {
-        order: 3;
-    }
-
-    .budgetTopicTitle {
-        font-size: 1.3rem;
-    }
-
-    .budgetCategoryContainer {
-        width: 100%;
-    }
-
-    .budgetTable th {
-    font-size: 1.3rem; 
-}
-
-    .budgetTable td {
-    font-size: 1.2rem;
-}
-
-
 
 }
