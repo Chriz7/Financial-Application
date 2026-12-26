@@ -192,6 +192,7 @@ table tr {
     scroll-snap-align: start;
 }
 
+/*1.03 test*/
 .controlButton, .controlInput {
     font-size: .8em;
     border: none;
@@ -201,7 +202,7 @@ table tr {
     cursor: pointer; 
     transition: background-color 0.2s ease;
     margin: 10px 10px;
-    padding: 12ox 20px;
+    padding: 12px 20px;
 }
 
 .controlButton {

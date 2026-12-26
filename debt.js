@@ -106,7 +106,7 @@ function handleDebtSetupClick() {
     //pointer to the container with the debt accounts and table
     const debtAccountsContainer = document.getElementById('debtAccountsContainer');
 
-    //inserting the debt HTML
+    //inserting the debt HTML. 1.03
     debtAccountsContainer.innerHTML = 
         `
         <div class = 'debtStrategiesContainer centered'>
