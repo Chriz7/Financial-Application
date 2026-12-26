@@ -83,7 +83,7 @@ function handleEducationSetupClick () {
         `
     );
  
-    // This container has all of our videos
+    // This container has all of our videos. 1.025, video removal
     general.pageContentContainer.insertAdjacentHTML('beforeend',
         `
         <div class = 'masterVideosContainer'>
