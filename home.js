@@ -90,26 +90,18 @@ export function setupHomeShortcutListener (homeShortcutBtn) {
             //creating pointers to the button and the intro container. if either is clicked the user will
             //be routed to that page
             const budgetShortcutBtn = document.getElementById("budgetShortcut");
-            const homeBudgetIntroContainer = document.getElementById("homeBudgetIntroContainer");
             budget.setupBudgetShortcutListener(budgetShortcutBtn);
-            budget.setupBudgetShortcutListener(homeBudgetIntroContainer);
 
 
             const debtShortcutBtn = document.getElementById("debtShortcut");
-            const homeDebtIntroContainer = document.getElementById("homeDebtIntroContainer");
             debt.setupDebtShortcutListener(debtShortcutBtn);
-            debt.setupDebtShortcutListener(homeDebtIntroContainer);
 
 
             const investShortcutBtn = document.getElementById("investShortcut");
-            const homeInvestmentIntroContainer = document.getElementById("homeInvestmentIntroContainer");
             investments.setupInvestmentShortcutListener(investShortcutBtn);
-            investments.setupInvestmentShortcutListener(homeInvestmentIntroContainer);
 
             const educationShortcutBtn = document.getElementById("educationShortcut");
-            const homeEducationIntroContainer = document.getElementById("homeEducationIntroContainer");
             education.setupEducationShortcutListener(educationShortcutBtn);
-            education.setupEducationShortcutListener(homeEducationIntroContainer);
     
             homeEventsLoaded = true;
                     

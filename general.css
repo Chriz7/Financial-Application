@@ -167,14 +167,13 @@ input, button {
 }
 
 .hover-box {
-    width: 100%;
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
     background: rgba(0, 0, 0, 0.8);
     color: white;
-    padding: 10px 20px;
+    padding: 10px 40px;
     border-radius: 8px;
     white-space: nowrap;
     opacity: 0;
